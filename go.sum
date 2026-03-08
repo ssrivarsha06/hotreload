@@ -1,0 +1,4 @@
+github.com/fsnotify/fsnotify v1.7.0 h1:8JEaf8x7DqheTdOqDEnoBEiDwHoN3eeJtUaNhBOAtH4=
+github.com/fsnotify/fsnotify v1.7.0/go.mod h1:40Bi/Hjal2x3/7Q7Nay++ZhZwpr+BoTRZsTGAWgT1ow=
+golang.org/x/sys v0.15.0 h1:h48lPFYpsTvQJZF4EKyI4vjcPsl/XjkBKGGaFqNxATs=
+golang.org/x/sys v0.15.0/go.mod h1:/VUhepiaJMbbeZIIzbZqZCFNTWnbl/sDER8z1t6KTEF=
